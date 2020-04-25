@@ -1,4 +1,4 @@
-It is possible to edit the entire GUI of the mod, including the icons of the steps, just take the model below and use an image editor to change the coloring and include the icons in their respective indexes in the way you prefer.
+It is possible to edit the entire GUI of the mod, including the icons of the stages, just take the model below and use an image editor to change the coloring and include the icons in their respective indexes in the way you prefer.
 
 ## How to edit as GUI images:
 
