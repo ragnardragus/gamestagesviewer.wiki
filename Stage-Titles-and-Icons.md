@@ -13,3 +13,4 @@ Examples:
 These settings will add a title (Stone Age) and an icon (index 0) for the stageone, in addition it adds a title (Tech Age) and an icon (index 1) for the stagetwo.
 
 See to:  
+[Gui Template](https://github.com/ragnardragus/gamestagesviewer/wiki/Gui-Template)
